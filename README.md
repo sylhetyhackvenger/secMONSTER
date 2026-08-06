@@ -260,7 +260,92 @@ Provides:
 · JWT security assessment
 · Authorization validation
 
----
+--- 
+🏛️ Network & Cloud Architecture Simulator
+
+Models modern multi-cloud and hybrid network architectures for realistic attack simulation:
+
+```mermaid
+graph TD
+    subgraph Internet
+        A[Attacker]
+    end
+
+    subgraph Cloud_Providers
+        subgraph AWS
+            B1[EC2 Instance]
+            B2[S3 Bucket]
+            B3[IAM Role]
+        end
+        subgraph GCP
+            C1[Compute Engine]
+            C2[Cloud Storage]
+        end
+        subgraph Azure
+            D1[Virtual Machine]
+            D2[Blob Storage]
+        end
+    end
+
+    subgraph On_Premise
+        E1[Internal Web Server]
+        E2[Internal Database]
+    end
+
+    A --> B1
+    B1 --> B3
+    B3 --> B2
+    B1 --> C1
+    C1 --> C2
+    C1 --> D1
+    D1 --> D2
+    B1 -- VPN/Peering --> E1
+    E1 --> E2
+```
+
+Key Features:
+
+· Multi-cloud integration (AWS, GCP, Azure)
+· Hybrid network topology modeling
+· Traffic routing simulation
+· Security control emulation
+· Comprehensive API mocking
+· Persistent data sessions
+
+🔧 Application & Service Architecture Simulator
+
+Models microservice architectures to identify injection points and logic flaws:
+
+```mermaid
+graph LR
+    Client --> GW[API Gateway]
+    subgraph Microservices
+        GW --> Auth[Auth Service]
+        GW --> API[User API]
+        GW --> LLM[LLM Service]
+        GW --> Web3[Web3 Interface]
+        Auth --> DB[(User DB)]
+        API --> DB
+        LLM --> LB[Load Balancer]
+        subgraph ML_Cluster
+            LB --> ML1[Inference 1]
+            LB --> ML2[Inference 2]
+        end
+        Web3 --> BC[Blockchain]
+        API -- gRPC --> Cache[(Redis)]
+    end
+    CI[CI/CD Pipeline] -.-> Auth
+    CI -.-> API
+```
+
+Key Features:
+
+· API lifecycle management
+· Microservices modeling with service mesh
+· Dynamic dependency injection
+· Modern backend models (Web3, AI/LLM, CI/CD)
+· Service mesh security (mTLS, Istio, Envoy)
+
 
 🚀 Installation & Quick Start
 
