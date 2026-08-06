@@ -1,6 +1,10 @@
 # 🚀 secMONSTER - Advanced Security Assessment & Exploitation Framework
 
 <p align="center">
+  <img src="assets/1.png" alt="Banner 1" width="100%">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status Active">
   <img src="https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge" alt="Build Passing">
@@ -149,6 +153,10 @@ Mobile Frida, MobSF, Drozer, Objection, APKTool, Jadx Mobile testing
 Wireless Aircrack-ng, Kismet, Wifite, Hashcat, BetterCap, Ettercap Wireless testing
 Stealth & Evasion Veil, Shellter, Packers, ProxyChains, Tor Evasion
 Persistence Cron jobs, Systemd, Registry, Scheduled Tasks, SSH Keys, Windows Services Persistence
+
+<p align="center">
+  <img src="assets/2.png" alt="Banner 2" width="100%">
+</p>
 
 ---
 
