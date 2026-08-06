@@ -274,7 +274,7 @@ Installation
 
 ```bash
 # Clone repository
-git clone https://github.com/your-repo/secMONSTER.git
+git clone https://github.com/sylhetyhackvenger/secMONSTER
 cd secMONSTER
 
 # Install dependencies
