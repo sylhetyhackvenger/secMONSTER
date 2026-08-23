@@ -1,0 +1,64 @@
+# Core Framework Requirements
+aiohttp>=3.9.0
+aiofiles>=23.2.0
+colorama>=0.4.6
+dnspython>=2.4.0
+requests>=2.31.0
+cryptography>=41.0.0
+
+# HTTP/2 Support (optional but recommended)
+h2>=4.1.0
+hyperframe>=6.0.0
+
+# Database & Storage
+sqlite3-helper>=0.2.0
+
+# Networking & Proxying
+pyopenssl>=23.0.0
+pysocks>=1.7.1
+urllib3>=2.0.0
+
+# Data Processing
+pyyaml>=6.0
+jinja2>=3.1.0
+markdown>=3.5.0
+json5>=0.9.0
+
+# Testing & Validation
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Advanced Features
+# For GraphQL testing
+graphql-core>=3.2.0
+# For JWT manipulation
+pyjwt>=2.6.0
+# For XML processing
+lxml>=4.9.0
+defusedxml>=0.7.1
+# For WebSocket testing
+websockets>=12.0
+# For DNS operations
+dns-query>=0.1.0
+# For OAuth testing
+oauthlib>=3.2.0
+# For SAML testing
+python-saml>=1.16.0
+# For AWS metadata testing
+boto3>=1.28.0
+# For Kubernetes testing
+kubernetes>=26.0.0
+# For Redis operations
+redis>=4.5.0
+# For MongoDB operations
+pymongo>=4.5.0
+
+# Reporting & Output
+tabulate>=0.9.0
+click>=8.1.0
+rich>=13.5.0
+pygments>=2.16.0
+
+# Development Tools
+python-dotenv>=1.0.0
+watchdog>=3.0.0
